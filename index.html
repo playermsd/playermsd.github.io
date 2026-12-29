@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Gift For You</title>
+<style>
+body { background:#111; color:white; text-align:center; font-family:Arial; padding-top:100px; }
+#gift { font-size:120px; cursor:pointer; }
+#msg { display:none; color:gold; }
+</style>
+</head>
+<body>
+<div id="gift" onclick="openGift()">🎁</div>
+<p id="text">Click the gift to open</p>
+<h1 id="msg">🎉 Happy New Year 🎉<br>to my dear friend!</h1>
+<script>
+function openGift() {
+  document.getElementById("gift").innerHTML = "🎊";
+  document.getElementById("text").style.display = "none";
+  document.getElementById("msg").style.display = "block";
+}
+</script>
+</body>
+</html>
